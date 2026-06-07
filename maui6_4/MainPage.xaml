@@ -1,0 +1,54 @@
+﻿ ﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="maui6_4.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30" Spacing="20" VerticalOptions="Center">
+
+            <Label Text="Automatyczny Kalkulator BMI"
+                   FontSize="24"
+                   FontAttributes="Bold"
+                   TextColor="#2C3E50"
+                   HorizontalOptions="Center" />
+
+            <StackLayout Spacing="5">
+                <Label Text="Waga (kg):" FontSize="16" TextColor="#34495E" />
+                <Entry Text="{Binding Waga, Mode=TwoWay}"
+                       Keyboard="Numeric"
+                       Placeholder="Wpisz wagę..."
+                       FontSize="18" />
+            </StackLayout>
+
+            <StackLayout Spacing="5">
+                <Label Text="Wzrost (cm):" FontSize="16" TextColor="#34495E" />
+                <Entry Text="{Binding Wzrost, Mode=TwoWay}"
+                       Keyboard="Numeric"
+                       Placeholder="Wpisz wzrost..."
+                       FontSize="18" />
+            </StackLayout>
+
+            <Border StrokeThickness="1" Stroke="#E0E0E0" Padding="20" BackgroundColor="#FAFAFA" Margin="0,10,0,0">
+                <VerticalStackLayout Spacing="15" HorizontalOptions="Center">
+
+                    <Label Text="Twoje BMI:" FontSize="18" TextColor="#7F8C8D" HorizontalOptions="Center" />
+
+                    <Label Text="{Binding Bmi, StringFormat='{0:F2}'}"
+                           FontSize="48"
+                           FontAttributes="Bold"
+                           TextColor="#27AE60"
+                           HorizontalOptions="Center" />
+
+                    <Label Text="{Binding InterpretacjaBMI}"
+                           FontSize="20"
+                           FontAttributes="Bold"
+                           TextColor="#2C3E50"
+                           HorizontalOptions="Center" />
+
+                </VerticalStackLayout>
+            </Border>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
